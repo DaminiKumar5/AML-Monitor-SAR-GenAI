@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-border-line: rgba(255, 255, 255, 0.15);
+  --color-border-strong: rgba(255, 255, 255, 0.3);
+  --color-risk-high: #FF3B30;
+  --color-risk-mid: #FFCC00;
+  --color-bg-dark: #0A0A0A;
+}
+
+@layer utilities {
+  .editorial-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-style: italic;
+    font-size: 3.5rem;
+    line-height: 0.9;
+    letter-spacing: -0.03em;
+  }
+  .serif {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+  .label-micro {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    opacity: 0.6;
+    font-weight: 700;
+  }
+  .scroll-hide::-webkit-scrollbar {
+    display: none;
+  }
+}

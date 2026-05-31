@@ -1,0 +1,6 @@
+{
+  "name": "AML Monitor & SAR GenAI",
+  "description": "Automated Anti-Money Laundering (AML) Monitor that detects structuring and velocity spikes, generating regulatory-compliant Suspicious Activity Reports (SARs) using GenAI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
